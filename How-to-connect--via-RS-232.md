@@ -5,3 +5,5 @@ Probably the clones will work also
 [Ds18B20 to RS232](https://www.google.pl/search?q=RS232+onewire&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjAp_3O98XKAhVipnIKHRyDBHMQ_AUIBygB&biw=1920&bih=911)
 
 I made it on a board for simplity.
+![This is my converter](http://1drv.ms/1SKRlhK)
+I have added a connectors for 3 DS18B20 and a LED diode.
