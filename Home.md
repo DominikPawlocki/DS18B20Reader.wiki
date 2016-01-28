@@ -12,3 +12,5 @@ I added:
 - CRC checking
 - async/await calls
 - code refractor and clean.
+
+Maybe it will be useful for somebody who want to read the temperature in own C# solution.
